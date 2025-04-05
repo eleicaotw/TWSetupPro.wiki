@@ -40,8 +40,19 @@ Cada condição atua de forma individual para filtrar **aldeias com entre 1 e 3 
 
 
 ### ⚡ NT ⚡
-> - **Descrição:** Aldeias com Nobre Train completo e pronto para ataque.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_⚡ NT ⚡.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias com 3 ou mais nobres, prontas para novas conquistas.
+> - 🏷️ **Filtro do Grupo Dinâmico – ⚡ NT ⚡**
+
+```yaml
+✅ Unidades: Nobre >> na aldeia de origem >> ≥ 3  
+✅ Grupo manual: Faz parte de ⚔️ Ataque ⚔️
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Filtra aldeias com **3 ou mais nobres**, separando aquelas **prontas para novas conquistas**.
+
+---
 
 ### 🐎 Farm 🐎
 > - **Descrição:** Aldeias com cavalaria leve livre e fora do grupo de OP, ideais para coleta.
@@ -118,20 +129,57 @@ Filtra aldeias **defensivas na linha de frente**, que **não estão sendo atacad
 
 ---
 ### 🔰 Blind - Muito Fraco 🔰
-> - **Descrição:** Aldeias no front com menos de 4k de blindagem. Prioridade urgente de reforço.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🔰 Blind - Muito Fraco 🔰.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias do front com menos de 10k de população defensiva.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🔰 Blind - Muito Fraco 🔰**
 
+```yaml
+✅ Unidades de apoio: População >> ≤ 10000  
+✅ Grupo manual: Faz parte de 🔴 FRONT 🔴
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Aldeias que estão no front mas **ainda sem tropas defensivas suficientes** (blindagem fraca).
+
+---
 ### 🔰 Blind - Fraco 🔰
-> - **Descrição:** Aldeias com blindagem inferior a 7k. Precisam de reforço em breve.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🔰 Blind - Fraco 🔰.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias no front com entre 10k e 35k de população defensiva.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🔰 Blind - Fraco 🔰**
+
+```yaml
+✅ Unidades de apoio: População >> ≥ 10000  
+✅ Unidades de apoio: População >> ≤ 35000  
+✅ Grupo manual: Faz parte de 🔴 FRONT 🔴
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Usado para detectar aldeias **parcialmente blindadas**, com foco em reforço.
+
+---
 
 ### 🔰 Blind - Médio 🔰
-> - **Descrição:** Aldeias com blindagem razoável (entre 7k e 10k). Monitoramento contínuo.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🔰 Blind - Médio 🔰.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias no front com blindagem intermediária entre 35k e 60k.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🔰 Blind - Médio 🔰**
 
+```yaml
+✅ Unidades de apoio: População >> ≥ 35000  
+✅ Unidades de apoio: População >> ≤ 60000  
+✅ Grupo manual: Faz parte de 🔴 FRONT 🔴
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Agrupa aldeias com blindagem entre fraca e forte, **úteis como reforço intermediário**.
+
+---
 ### 🔰 Blind - Bom 🔰
-> - **Descrição:** Aldeias com blindagem forte (> 10k). Consideradas seguras.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🔰 Blind - Bom 🔰.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias no front com 60k ou mais de população defensiva.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🔰 Blind - Bom 🔰**
+
+```yaml
+✅ Unidades de apoio: População >> ≥ 60000  
+✅ Grupo manual: Faz parte de 🔴 FRONT 🔴
 
 ### 🎯 Ataque Full 🎯
 > - **Descrição:** Aldeias com população máxima de tropas e sem ataques em andamento.
@@ -195,24 +243,83 @@ Identifica aldeias **com tropas em ataque ativo**, útil para monitoramento e co
 ---
 
 ### 🔟 Ataque 10% 🔟
-> - **Descrição:** Aldeias ofensivas com bônus de fazenda de 10%. Ideal para fulls pesadas.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🔟 Ataque 10% 🔟.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias com bônus ou modificação de população, ideais para ataque.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🔟 Ataque 10% 🔟**
+
+```yaml
+✅ Modificação: Tem >> Plantação crescente  
+✅ Aldeia-bônus: Tem >> bônus de 10% na população  
+✅ Grupo manual: Faz parte de ⚔️ Ataque ⚔️
+```
+
+> - 🔗 **Combinação de Filtros**  
+✅ **Há combinação de filtros.**  
+Seleciona aldeias no grupo ⚔️ Ataque ⚔️ que possuem **modificação OU bônus de população ativa**.
+
+---
 
 ### 💣 Ataque 20% 💣
-> - **Descrição:** Aldeias ofensivas com bônus de fazenda de 20%. Ideal para farm e ataque leve.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_💣 Ataque 20% 💣.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias com ambos os bônus de população ativos (mod + bônus), com potência ofensiva.
+> - 🏷️ **Filtro do Grupo Dinâmico – 💣 Ataque 20% 💣**
+
+```yaml
+✅ Modificação: Tem >> Plantação crescente  
+✅ Aldeia-bônus: Tem >> bônus de 10% na população  
+✅ Grupo manual: Faz parte de ⚔️ Ataque ⚔️
+```
+
+> - 🔗 **Combinação de Filtros**  
+✅ **Há combinação de filtros.**  
+Seleciona aldeias com **modificação E bônus de população ativos**, tornando-as ideais para grupos de **potência ofensiva**.
+
+---
 
 ### 🛠️ Upar Geral 🛠️
-> - **Descrição:** Aldeias que precisam ser evoluídas de forma geral. Atenção à estrutura.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🛠️ Upar Geral 🛠️.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias com construções prioritárias que ainda não atingiram nível ideal.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🛠️ Upar Geral 🛠️**
+
+```yaml
+✅ Edifício Principal: Nível >> < 20  
+✅ Quartel: Nível >> < 15  
+✅ Estábulo: Nível >> < 10  
+✅ Oficina: Nível >> < 5
+```
+
+> - 🔗 **Combinação de Filtros**  
+✅ **Há combinação de filtros.**  
+Todas as condições devem ser verdadeiras para que a aldeia seja filtrada. Foco em **evolução estrutural geral**.
+
+---
 
 ### 🛠️ Upar BBs 🛠️
-> - **Descrição:** Aldeias conquistadas de bárbaras, precisam ser evoluídas rapidamente.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🛠️ Upar BBs 🛠️.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias bárbaras em fase de desenvolvimento estrutural.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🛠️ Upar BBs 🛠️**
+
+```yaml
+✅ Grupo manual: Faz parte de BB  
+✅ Edifício Principal: Nível >> < 20  
+✅ Quartel: Nível >> < 10  
+✅ Estábulo: Nível >> < 5
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Cada filtro atua separadamente para destacar **aldeias bárbaras em construção**.
 
 ### 🛠️ Upar Muro Front 🛠️
-> - **Descrição:** Aldeias no front que precisam de prioridade no muro e defesa.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🛠️ Upar Muro Front 🛠️.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias no front com muralha abaixo do nível ideal.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🛠️ Upar Muro Front 🛠️**
+
+```yaml
+✅ Grupo manual: Faz parte de 🔴 FRONT 🔴  
+✅ Muralha: Nível >> < 20
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Filtra aldeias do front cuja **muralha ainda está em processo de melhoria**.
+
+---
 
 
 **Observação:** As imagens ilustrativas dos filtros devem ser utilizadas como base para recriar os grupos no jogo.
