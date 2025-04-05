@@ -3,9 +3,17 @@ Abaixo estão os 22 grupos utilizados neste modelo, com suas descrições e fina
 
 
 ### ⛔ Ataque a Caminho ⛔
-> - **Descrição:** Aldeias que estão com comandos de ataque ativos.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_⛔ Ataque a Caminho ⛔.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias que já possuem ataques enviados, útil para acompanhamento e controle de movimentações.
+> - 🏷️ **Filtro do Grupo Dinâmico – ⛔ Ataque a Caminho ⛔**
 
+```yaml
+✅ Ataque a caminho: Tem ataque(s) a caminho >> ≥ 1  
+✅ Grupo manual: Faz parte de ⚔️ Ataque ⚔️
+```
+
+> - 🔗 **Combinação de Filtros**  
+✅ **Há combinação de filtros.**  
+Somente **aldeias do grupo ⚔️ Ataque ⚔️** que já tenham **ataques ativos a caminho** serão incluídas.
 ### ❌ Sem Grupo ❌
 > - **Descrição:** Aldeias que não pertencem a nenhum grupo manual principal, para triagem.
 > - 🏷️ **Filtro do Grupo Dinâmico – ❌ Sem Grupo ❌**
