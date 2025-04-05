@@ -19,7 +19,7 @@ Abaixo estão os 22 grupos utilizados neste modelo, com suas descrições e fina
 ✅ Unidades: Nobre >> na aldeia de origem >> ≥ 1
 ```
 
-### 🔗 **Combinação de Filtros**
+> - 🔗 **Combinação de Filtros**
 ❌ **Não há combinação de filtros.**  
 Cada condição atua de forma individual para filtrar **aldeias com entre 1 e 3 nobres**.
 
