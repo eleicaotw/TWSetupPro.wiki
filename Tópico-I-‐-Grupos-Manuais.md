@@ -12,12 +12,12 @@ Os grupos manuais são fundamentais para organização da conta, e como o própr
 > Aldeias que possuem Torre de Vigia devem ser marcadas aqui. Como a torre tem função estratégica de revelar tropas e comandos, esse grupo facilita a identificação dessas aldeias no mapa e permite melhor posicionamento.
 
 ### ⛪ **Igreja** 🙏  
-> Este grupo marca as aldeias que possuem igrejas. Em mundos com fé ativa, saber exatamente onde há uma igreja é essencial para manter a eficácia das tropas em regiões dominadas.
+> Este grupo marca as aldeias que possuem igrejas. Em mundos com igreja ativa, saber exatamente onde posicionar uma igreja é essencial para manter a eficácia das tropas em regiões dominadas.
 
 ### 🔴 **Front** 🔴  
 > Agrupe aqui as aldeias que estão na linha de frente contra inimigos. Permite visualização tática rápida e organização de defesa e ataque na região mais vulnerável ou de combate ativo.
 
 ### 🪓 **OP** 🪓  
-> Este grupo é destinado às aldeias que participarão de uma operação (OP). É um grupo temporário, que facilita o planejamento e envio coordenado de ataques durante eventos ofensivos programados.
+> Este grupo é destinado às aldeias que participarão de uma operação (OP). É um grupo temporário, que facilita o planejamento e envio coordenado de ataques durante eventos ofensivos programados, muito útil em mundos com farm e coleta ativa, pois assim conseguiremos manter as aldeias farmando e coletando e não afetando a OP.
 
-Esses grupos podem ser utilizados em conjunto com modelos de tropas, construções e filtros de exibição do mapa.
+Esses grupos podem ser utilizados em conjunto com modelos de tropas, construções, filtros de exibição do mapa e são a base importante para um bom sistema de grupos dinâmicos. 
