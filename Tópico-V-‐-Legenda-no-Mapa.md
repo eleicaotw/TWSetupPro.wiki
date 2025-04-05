@@ -1,8 +1,6 @@
-**Tópico 6 – Legenda do Mapa**
+# A legenda do mapa é uma funcionalidade essencial no processo de organização e visualização da sua conta no mapa global do jogo. Ela permite que, com o uso de ícones e cores, o jogador consiga rapidamente identificar a função e o tipo de cada aldeia.
 
-A legenda do mapa é uma funcionalidade essencial no processo de organização e visualização da sua conta no mapa global do jogo. Ela permite que, com o uso de ícones e cores, o jogador consiga rapidamente identificar a função e o tipo de cada aldeia.
-
-Abaixo está a legenda sugerida:
+###Abaixo está a legenda sugerida:
 
 | Nome no Mapa           | Função Principal                              |
 |------------------------|-----------------------------------------------|
@@ -24,5 +22,8 @@ Abaixo está a legenda sugerida:
 ### Exemplo visual:
 
 ![image](https://github.com/user-attachments/assets/56174402-2c8d-46e0-935a-f13384ef391a)
+
+###Imagem de Auxilio para os grupos de blind.
+`https://cdn-icons-png.flaticon.com/512/57/57595.png`
 
 **Autor:** Eleição
