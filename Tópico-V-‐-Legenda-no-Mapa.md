@@ -6,23 +6,23 @@ Abaixo está a legenda sugerida:
 
 | Nome no Mapa           | Função Principal                              |
 |------------------------|-----------------------------------------------|
-| 🧲 Torre               | Aldeia onde há torre de vigia posicionada     |
-| ⛪ Igreja              | Aldeia onde há igreja posicionada             |
-| Blind - Bom            | Aldeia com blindagem muito forte              |
-| Blind - Médio          | Aldeia com blindagem intermediária            |
-| Blind - Fraco          | Aldeia com blindagem fraca                    |
-| Blind - Muito Fraco    | Aldeia com blindagem muito fraca              |
-| 🌟 Ataque Full        | Aldeia ofensiva com tropas completas          |
-| 🔴 Semi Full          | Aldeia ofensiva com tropas parciais           |
-| 🚩 Refazendo Ataque   | Aldeia ofensiva em recomposição de tropas     |
-| 🔥 Atacando           | Aldeia que está enviando ataques              |
-| 🛡 Def Mar            | Aldeia defensiva para blindagem geral         |
-| 🛡 Def Front          | Aldeia defensiva em frente de ataque          |
-| ⚡ NT                  | Aldeia com nobre train completo pronto        |
-| ⚡ Nobre               | Aldeia com 1 a 3 nobres disponíveis            |
+| 🗼 Torre 🗼              | Aldeia onde há torre de vigia posicionada     |
+| ⛪ Igreja 🙏🏻             | Aldeia onde há igreja posicionada             |
+| 🔰 Blind - Bom 🔰           | Aldeia com blindagem muito forte              |
+| 🔰 Blind - Médio 🔰          | Aldeia com blindagem intermediária            |
+| 🔰 Blind - Fraco 🔰          | Aldeia com blindagem fraca                    |
+| 🔰 Blind - Muito Fraco 🔰    | Aldeia com blindagem muito fraca              |
+| 🎯 Ataque Full 🎯        | Aldeia ofensiva com tropas completas          |
+| 🔴 Semi Full 🔴          | Aldeia ofensiva com tropas parciais           |
+| 🚩 Refazendo Ataque 🚩   | Aldeia ofensiva em recomposição de tropas     |
+| 🔥 Atacando 🔥           | Aldeia que está enviando ataques              |
+| 🛡️ Def Mar 🛡️            | Aldeia defensiva para blindagem geral         |
+| 🛡️ Def Front 🛡️        | Aldeia defensiva em frente de ataque          |
+| ⚡ NT ⚡                  | Aldeia com nobre train completo pronto        |
+| ⚡ Nobre ⚡              | Aldeia com 1 a 3 nobres disponíveis            |
 
 ### Exemplo visual:
 
-![Legenda do mapa](legenda_mapa.png)
+![image](https://github.com/user-attachments/assets/56174402-2c8d-46e0-935a-f13384ef391a)
 
 **Autor:** Eleição
