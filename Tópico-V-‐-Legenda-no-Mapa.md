@@ -16,7 +16,7 @@ Um grande diferencial dessa organização é que os **grupos são dinâmicos**: 
 - Apoio visual para jogadores mobile que **não têm acesso ao mouse**.
 - **Atualização automática** conforme as condições mudam.
 
-### Abaixo está a legenda sugerida:
+Abaixo está a legenda sugerida:
 
 | Nome no Mapa           | Função Principal                              |
 |------------------------|-----------------------------------------------|
@@ -35,11 +35,11 @@ Um grande diferencial dessa organização é que os **grupos são dinâmicos**: 
 | ⚡ NT ⚡                  | Aldeia com NT completo pronto        |
 | ⚡ Nobre ⚡              | Aldeia com 1 a 3 nobres disponíveis            |
 
-### Exemplo visual:
+Exemplo visual:
 
 ![image](https://github.com/user-attachments/assets/6adacb90-39d4-4fe2-a6bc-4b500346196b)
 
-### Imagem de Auxilio para os grupos de blind.
+### 🛡️ Imagem de Auxilio para os grupos de blind.
 
 `https://cdn-icons-png.flaticon.com/512/57/57595.png`
 
