@@ -8,7 +8,7 @@ Este documento apresenta um conjunto de ferramentas organizacionais, como:
 - Scripts prontos para barra de acesso rápido
 
 Vale reforçar que esse modelo não é definitivo. Cada jogador pode (e deve) adaptá-lo conforme:
-- Estilo de jogo (ofensivo, defensivo, misto)
+- Estilo de jogo (ofensivo e defensivo)
 - Realidade do mundo (configurações, velocidade, recursos)
 - Táticas utilizadas pelo grupo ou tribo
 
