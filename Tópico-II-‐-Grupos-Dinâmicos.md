@@ -1,6 +1,7 @@
 Os grupos dinâmicos permitem classificar automaticamente as aldeias com base em filtros e condições específicas.
 Abaixo estão os 22 grupos utilizados neste modelo, com suas descrições e finalidade tática:
 
+
 > ### ⛔ Ataque a Caminho ⛔
 > - **Descrição:** Aldeias que estão com comandos de ataque ativos.
 > - **Filtro(s) aplicado(s):** ![Filtro](filtro_⛔ Ataque a Caminho ⛔.jpg) ou combinação, se houver
