@@ -2,6 +2,8 @@
 # 🛡️ Sistema de Defesa por População (POP) no Tribal Wars
 **Guia Explicativo | by Eleição**
 
+Esse guia tem como meta ajudar tribos a se consolidarem com seus sistemas defensivos.
+
 ---
 
 ## 📌 Introdução
