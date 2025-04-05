@@ -1,6 +1,6 @@
-# A legenda do mapa é uma funcionalidade essencial no processo de organização e visualização da sua conta no mapa global do jogo. Ela permite que, com o uso de ícones e cores, o jogador consiga rapidamente identificar a função e o tipo de cada aldeia.
+A legenda do mapa é uma funcionalidade essencial no processo de organização e visualização da sua conta no mapa global do jogo. Ela permite que, com o uso de ícones e cores, o jogador consiga rapidamente identificar a função e o tipo de cada aldeia.
 
-###Abaixo está a legenda sugerida:
+### Abaixo está a legenda sugerida:
 
 | Nome no Mapa           | Função Principal                              |
 |------------------------|-----------------------------------------------|
