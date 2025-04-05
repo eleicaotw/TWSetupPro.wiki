@@ -138,5 +138,4 @@ javascript: var heavyCav=4; $.getScript('https://dl.dropboxusercontent.com/s/idw
 
 ---
 
-Se tiver dúvidas, poste no fórum ou entre em contato com o responsável pelo sistema.  
-**Assinado: Eleição**
+**Eleição**
