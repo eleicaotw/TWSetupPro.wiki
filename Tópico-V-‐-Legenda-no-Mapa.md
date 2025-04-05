@@ -23,7 +23,8 @@ A legenda do mapa é uma funcionalidade essencial no processo de organização e
 
 ![image](https://github.com/user-attachments/assets/56174402-2c8d-46e0-935a-f13384ef391a)
 
-###Imagem de Auxilio para os grupos de blind.
+### Imagem de Auxilio para os grupos de blind.
+
 `https://cdn-icons-png.flaticon.com/512/57/57595.png`
 
 **Autor:** Eleição
