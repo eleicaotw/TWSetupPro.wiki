@@ -1,4 +1,4 @@
-O sistema "Organização Básica-Média de Conta 2.0" foi desenvolvido com base em experiências práticas e em modelos de organização utilizados por jogadores experientes do Tribal Wars. Ele visa auxiliar jogadores que buscam maior desempenho na gestão da sua conta, seja em mundos competitivos ou em fases de aprendizado.
+O sistema "Organização de Conta 2.0" foi desenvolvido com base em experiências práticas e em modelos de organização utilizados por jogadores experientes do Tribal Wars. Ele visa auxiliar jogadores que buscam maior desempenho na gestão da sua conta, seja em mundos competitivos ou em fases de aprendizado.
 
 Este documento apresenta um conjunto de ferramentas organizacionais, como:
 - Grupos manuais e dinâmicos para classificação das aldeias
