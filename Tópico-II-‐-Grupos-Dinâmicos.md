@@ -7,8 +7,21 @@ Abaixo estão os 22 grupos utilizados neste modelo, com suas descrições e fina
 > - **Filtro(s) aplicado(s):** ![Filtro](filtro_⛔ Ataque a Caminho ⛔.jpg) ou combinação, se houver
 
 ### ❌ Sem Grupo ❌
-> - **Descrição:** Aldeias que não pertencem a nenhum grupo dinâmico ou manual. Útil para revisão de organização.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_❌ Sem Grupo ❌.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias que não pertencem a nenhum grupo manual principal, para triagem.
+> - 🏷️ **Filtro do Grupo Dinâmico – ❌ Sem Grupo ❌**
+
+```yaml
+✅ Grupo manual: Não faz parte de ⚔️ Ataque ⚔️  
+✅ Grupo manual: Não faz parte de 🛡️ Defesa 🛡️  
+✅ Grupo manual: Não faz parte de ⛪ Igreja 🙏  
+✅ Grupo manual: Não faz parte de 🗼 Torre 🗼
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Aldeias fora de qualquer grupo principal, servindo para **revisão ou reclassificação**.
+
+---
 
 ### ⚡ Nobre ⚡
 > - **Descrição:** Aldeias que possuem entre 1 a 3 nobres disponíveis.
@@ -30,9 +43,20 @@ Cada condição atua de forma individual para filtrar **aldeias com entre 1 e 3 
 > - **Descrição:** Aldeias com Nobre Train completo e pronto para ataque.
 > - **Filtro(s) aplicado(s):** ![Filtro](filtro_⚡ NT ⚡.jpg) ou combinação, se houver
 
-### 🐴 Farm 🐴
-> - **Descrição:** Aldeias usadas para farm (ataque a bárbaras ou jogadores com tropas leves).
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🐴 Farm 🐴.jpg) ou combinação, se houver
+### 🐎 Farm 🐎
+> - **Descrição:** Aldeias com cavalaria leve livre e fora do grupo de OP, ideais para coleta.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🐎 Farm 🐎**
+
+```yaml
+✅ Unidades: Cavalaria leve >> pertencem à aldeia >> ≥ 10  
+✅ Grupo manual: Não faz parte de 🪓 OP 🪓
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Filtra aldeias com **cavalaria leve disponível** e **fora do grupo de OP**.
+
+---
 
 ### 🌲 Coleta 💰
 > - **Descrição:** Aldeias configuradas com coleta ativa de recursos.
@@ -71,16 +95,50 @@ Cada condição atua de forma individual para filtrar **aldeias com entre 1 e 3 
 > - **Filtro(s) aplicado(s):** ![Filtro](filtro_🎯 Ataque Full 🎯.jpg) ou combinação, se houver
 
 ### 🔴 Semi Full 🔴
-> - **Descrição:** Aldeias ofensivas com composição parcial. Devem completar tropas.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🔴 Semi Full 🔴.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias com tropas entre 11k e 18,5k, disponíveis para uso.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🔴 Semi Full 🔴**
 
+```yaml
+✅ População: Tropas >> ≤ 18500  
+✅ População: Tropas >> ≥ 11000  
+✅ Ataque em curso: Nenhum ataque(s) em curso
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Detecta aldeias com **tropas entre 11k e 18,5k**, disponíveis para uso.
+
+---
 ### 🚩 Refazendo Ataque 🚩
-> - **Descrição:** Aldeias ofensivas que já atacaram e estão recompondo tropas.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🚩 Refazendo Ataque 🚩.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias abaixo de 11k de tropas e sem ataques ativos.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🚩 Refazendo Ataque 🚩**
+
+```yaml
+✅ População: Tropas >> ≤ 11000  
+✅ Ataque em curso: Nenhum ataque(s) em curso
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Seleciona aldeias com tropas abaixo de 11k e **sem ataques ativos**.
+
+---
 
 ### 🔥 Atacando 🔥
-> - **Descrição:** Aldeias com comandos de ataque em andamento. Em operação ofensiva.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🔥 Atacando 🔥.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias com tropas em ataque ativo, usadas para controle e monitoramento.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🔥 Atacando 🔥**
+
+```yaml
+✅ Unidades: Bárbaro >> fora da aldeia de origem >> ≥ 1000  
+✅ Unidades: Cavalaria leve >> fora da aldeia de origem >> ≥ 500  
+✅ Ataque em curso: Tem ataque(s) em curso >> ≥ 1
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Identifica aldeias **com tropas em ataque ativo**, útil para monitoramento e controle.
+
+---
 
 ### 🔟 Ataque 10% 🔟
 > - **Descrição:** Aldeias ofensivas com bônus de fazenda de 10%. Ideal para fulls pesadas.
