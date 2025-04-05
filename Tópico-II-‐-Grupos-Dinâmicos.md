@@ -12,7 +12,7 @@ Abaixo estão os 22 grupos utilizados neste modelo, com suas descrições e fina
 
 ### ⚡ Nobre ⚡
 > - **Descrição:** Aldeias que possuem entre 1 a 3 nobres disponíveis.
-> ### 🏷️ **Filtro do Grupo Dinâmico – ⚡ Nobre ⚡**
+> - 🏷️ **Filtro do Grupo Dinâmico – ⚡ Nobre ⚡**
 
 ```yaml
 ✅ Unidades: Nobre >> na aldeia de origem >> ≤ 3  
