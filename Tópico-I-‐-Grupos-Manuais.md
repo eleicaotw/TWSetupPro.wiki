@@ -1,6 +1,4 @@
-Os grupos manuais são fundamentais para organização da conta, e como o próprio nome já diz, eles devem ser criados e mantidos manualmente. Sua principal função é a marcação estratégica de aldeias com base na utilidade definida pelo próprio jogador.
-
-## Grupos manuais sugeridos:
+Os grupos manuais são fundamentais para organização da conta, e como o próprio nome já diz, eles devem ser criados e mantidos manualmente. Sua principal função é a marcação estratégica de aldeias com base na utilidade definida pelo próprio jogador, a seguir está a lista de grupos sugeridos.
 
 ### ⚔️ **Ataque** ⚔️  
 > Utilize este grupo para marcar todas as aldeias com função ofensiva. Ideal para facilitar o envio de ataques em massa, coordenação de operações e aplicação de modelos de tropas e construções específicas.
