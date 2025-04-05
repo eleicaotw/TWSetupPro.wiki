@@ -59,21 +59,64 @@ Filtra aldeias com **cavalaria leve disponível** e **fora do grupo de OP**.
 ---
 
 ### 🌲 Coleta 💰
-> - **Descrição:** Aldeias configuradas com coleta ativa de recursos.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🌲 Coleta 💰.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias disponíveis para coleta de recursos (fora da OP).
+> - 🏷️ **Filtro do Grupo Dinâmico – 🌲 Coleta 💰**
+
+```yaml
+✅ Grupo manual: Não faz parte de 🪓 OP 🪓
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Seleciona aldeias **livres de OP** para utilização em **coletas de recursos**.
+
+---
 
 ### 🛡️ Def Mar 🛡️
-> - **Descrição:** Aldeias defensivas para serem utilizadas em blindagem geral.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🛡️ Def Mar 🛡️.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias defensivas posicionadas fora do front.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🛡️ Def Mar 🛡️**
+
+```yaml
+✅ Grupo manual: Faz parte de 🛡️ Defesa 🛡️  
+✅ Grupo manual: Não faz parte de 🔴 Front 🔴
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Usado para destacar **aldeias defensivas fora da linha de frente** (retaguarda/backup).
+
+---
 
 ### 🛡️ Def Front 🛡️
-> - **Descrição:** Aldeias defensivas posicionadas no front, que estão sob ataque.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🛡️ Def Front 🛡️.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias posicionadas na linha de frente com função defensiva.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🛡️ Def Front 🛡️**
+
+```yaml
+✅ Grupo manual: Faz parte de 🛡️ Defesa 🛡️  
+✅ Grupo manual: Faz parte de 🔴 Front 🔴
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Aldeias com função **defensiva posicionadas no front**, independente de estarem ou não em combate.
+
+---
 
 ### 🛡️ Def Front Livre 🛡️
-> - **Descrição:** Aldeias defensivas no front que estão livres, sem receber ataques.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🛡️ Def Front Livre 🛡️.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias defensivas do front que não estão sendo atacadas.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🛡️ Def Front Livre 🛡️**
 
+```yaml
+✅ Ataque a caminho: Não tem ataque(s) a caminho  
+✅ Grupo manual: Faz parte de 🛡️ Defesa 🛡️  
+✅ Grupo manual: Faz parte de 🔴 Front 🔴
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Filtra aldeias **defensivas na linha de frente**, que **não estão sendo atacadas no momento**.
+
+---
 ### 🔰 Blind - Muito Fraco 🔰
 > - **Descrição:** Aldeias no front com menos de 4k de blindagem. Prioridade urgente de reforço.
 > - **Filtro(s) aplicado(s):** ![Filtro](filtro_🔰 Blind - Muito Fraco 🔰.jpg) ou combinação, se houver
@@ -91,8 +134,19 @@ Filtra aldeias com **cavalaria leve disponível** e **fora do grupo de OP**.
 > - **Filtro(s) aplicado(s):** ![Filtro](filtro_🔰 Blind - Bom 🔰.jpg) ou combinação, se houver
 
 ### 🎯 Ataque Full 🎯
-> - **Descrição:** Aldeias ofensivas com tropas completas, prontas para ofensivas.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_🎯 Ataque Full 🎯.jpg) ou combinação, se houver
+> - **Descrição:** Aldeias com população máxima de tropas e sem ataques em andamento.
+> - 🏷️ **Filtro do Grupo Dinâmico – 🎯 Ataque Full 🎯**
+
+```yaml
+✅ População: Tropas >> ≥ 18500  
+✅ Ataque em curso: Nenhum ataque(s) em curso
+```
+
+> - 🔗 **Combinação de Filtros**  
+❌ **Não há combinação de filtros.**  
+Identifica aldeias com **população máxima (full)** e **disponíveis para atacar**.
+
+---
 
 ### 🔴 Semi Full 🔴
 > - **Descrição:** Aldeias com tropas entre 11k e 18,5k, disponíveis para uso.
