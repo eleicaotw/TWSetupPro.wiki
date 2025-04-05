@@ -12,7 +12,19 @@ Abaixo estão os 22 grupos utilizados neste modelo, com suas descrições e fina
 
 ### ⚡ Nobre ⚡
 > - **Descrição:** Aldeias que possuem entre 1 a 3 nobres disponíveis.
-> - **Filtro(s) aplicado(s):** ![Filtro](filtro_⚡ Nobre ⚡.jpg) ou combinação, se houver
+> ### 🏷️ **Filtro do Grupo Dinâmico – ⚡ Nobre ⚡**
+
+```yaml
+✅ Unidades: Nobre >> na aldeia de origem >> ≤ 3  
+✅ Unidades: Nobre >> na aldeia de origem >> ≥ 1
+```
+
+### 🔗 **Combinação de Filtros**
+❌ **Não há combinação de filtros.**  
+Cada condição atua de forma individual para filtrar **aldeias com entre 1 e 3 nobres**.
+
+---
+
 
 ### ⚡ NT ⚡
 > - **Descrição:** Aldeias com Nobre Train completo e pronto para ataque.
