@@ -1,10 +1,10 @@
-### Barra de Acesso:
+### 💻 Barra de Acesso
 
 ![image](https://github.com/user-attachments/assets/3bbd757e-efa7-496a-8183-92cdf65b82c1)
 
 A barra de acesso rápido é uma ferramenta fundamental para produtividade dentro do Tribal Wars. Ela permite acesso ágil a scripts e ferramentas com apenas um clique.
 
-### Passo a Passo:
+### ⚙️ Passo a Passo
 
 1. Adicione este script na barra:
 ```
