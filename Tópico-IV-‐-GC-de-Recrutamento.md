@@ -4,7 +4,7 @@ Por exemplo, alguns modelos priorizam tropas ofensivas (como bárbaros e cavalar
 
 ### ⚙️Modelos de Tropas
 
-![image](https://github.com/user-attachments/assets/eac3bafe-42e8-488d-86d0-ff75dd6fb998)
+![image](https://github.com/user-attachments/assets/fe9eb64b-253c-4e83-a06f-74a0ade8e0f6)
 
 **Observação:** Essa tabela é apenas uma sugestão. Os modelos podem e devem ser ajustados conforme sua realidade de jogo e experiência.
 
